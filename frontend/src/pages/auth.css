@@ -1,0 +1,337 @@
+/* ========= صفحة تسجيل الدخول ========= */
+.auth-wrap {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.auth-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 24px rgba(0,0,0,.08);
+}
+
+.auth-logo {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.auth-logo__icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.auth-logo__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0 0 0.25rem;
+}
+
+.auth-logo__sub {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.auth-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 0.15rem;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+  transition: border-color 0.15s;
+  margin-bottom: 0.4rem;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: var(--news-accent);
+}
+
+.auth-input:disabled {
+  opacity: 0.6;
+}
+
+.auth-pass-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-pass-wrap .auth-input {
+  padding-left: 2.5rem;
+  margin-bottom: 0.4rem;
+}
+
+.auth-eye {
+  position: absolute;
+  left: 0.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0;
+  line-height: 1;
+  color: var(--text-muted);
+}
+
+.auth-btn {
+  margin-top: 0.6rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--news-accent);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.15s, transform 0.1s;
+}
+
+.auth-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.auth-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.auth-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.auth-alert {
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+  border-radius: 10px;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+/* ========= صفحة إدارة المستخدمين ========= */
+.users-page {
+  padding: 2rem 1.25rem 3rem;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.users-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.users-head h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0;
+}
+
+.users-form-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.users-form-card h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-h);
+  margin: 0 0 1.25rem;
+}
+
+.users-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+@media (max-width: 560px) {
+  .users-form { grid-template-columns: 1fr; }
+}
+
+.users-form-full {
+  grid-column: 1 / -1;
+}
+
+.users-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.users-form input,
+.users-form select {
+  padding: 0.6rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9rem;
+  transition: border-color 0.15s;
+}
+
+.users-form input:focus,
+.users-form select:focus {
+  outline: none;
+  border-color: var(--news-accent);
+}
+
+.users-form-actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-top: 0.25rem;
+}
+
+.users-btn {
+  padding: 0.6rem 1.25rem;
+  border-radius: 8px;
+  border: none;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.users-btn--primary {
+  background: var(--news-accent);
+  color: #fff;
+}
+
+.users-btn--ghost {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.users-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.users-alert {
+  padding: 0.6rem 0.9rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  margin-bottom: 0.75rem;
+}
+
+.users-alert--err { background: #fee2e2; border: 1px solid #fca5a5; color: #b91c1c; }
+.users-alert--ok  { background: #d1fae5; border: 1px solid #6ee7b7; color: #065f46; }
+
+/* جدول المستخدمين */
+.users-table-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.users-table th {
+  background: var(--code-bg);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  padding: 0.65rem 0.9rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.users-table td {
+  padding: 0.7rem 0.9rem;
+  border-top: 1px solid var(--border);
+  vertical-align: middle;
+  color: var(--text);
+}
+
+.users-table tr:hover td { background: var(--news-accent-soft); }
+
+.users-row--active td { background: color-mix(in srgb, var(--news-accent) 8%, transparent); }
+
+.users-role {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.users-role--admin { background: #fef3c7; color: #92400e; }
+.users-role--editor { background: #dbeafe; color: #1e40af; }
+
+.users-status {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.users-status--on  { background: #22c55e; }
+.users-status--off { background: #ef4444; }
+
+.users-mini {
+  padding: 3px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: background 0.12s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.users-mini:hover { background: var(--news-accent-soft); }
+.users-mini--danger { color: #dc2626; border-color: #fca5a5; }
+.users-mini--danger:hover { background: #fee2e2; }

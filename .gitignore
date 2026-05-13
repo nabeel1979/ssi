@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+frontend/dist/
+backend-dotnet/bin/
+backend-dotnet/obj/
+dotnet-publish/
+
+# Environment files (sensitive)
+backend/.env
+backend-dotnet/.env
+backend-dotnet/appsettings.Production.json
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.vs/
+
+# Temp deploy scripts
+ssh-*.mjs
+test-*.mjs
+test-*.ps1
+deploy-script.ps1
+deploy/
+
+# Uploads (media files - not in source control)
+backend/uploads/
+backend-dotnet/uploads/
+
+# SSH keys
+*.pub
+deploy_key
